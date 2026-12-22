@@ -29,7 +29,7 @@ Contributing
 - Ensure documentation is clear, accurate, and easy to understand for others.
 
 License
-- MIT
+- Original work in this repository is licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE). It permits commercial use, modification, and redistribution subject to its terms, including the exclusion of Anthropic and related parties defined in Section 2. Third-party materials retain their own licenses.
 
 Contact
 - If you have questions, please raise an issue in this repository or contact the maintainers.
